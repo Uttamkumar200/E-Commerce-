@@ -1,0 +1,29 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #b99a64;
+  outline-offset: 4px;
+}
+
+img {
+  display: block;
+}
+
+::selection {
+  background: #b99a64;
+  color: white;
+}
